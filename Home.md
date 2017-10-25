@@ -1,5 +1,5 @@
 Use Case Diagram
-[[https://github.com/richihrmo/PA165-F1Manager/blob/master/images/usecase.JPG]]
+[[https://github.com/richihrmo/PA165-F1Manager/blob/master/uml/usecase.JPG]]
 
 Class Diagram
-[[https://github.com/richihrmo/PA165-F1Manager/blob/master/images/classdiagram.JPG]]
+[[https://github.com/richihrmo/PA165-F1Manager/blob/master/umlclassdiagram.JPG]]
